@@ -4,7 +4,7 @@ https://github.com/paissaheavyindustries/Lemegeton/tree/master/Lemegeton/Languag
 
 The file structure is pretty straightforward - you can easily see which strings need translation or retranslation by checking out which lines are commented out in the language file. In the plugin, the language selection dropdown will also display the coverage of the translation (for example, for English it would display 100 %).
 
-You don't need to translate every possible line if you don't want to so please don't stress about there being so many lines - even one translation is already appreciated greatly! For any uncommented/undefined translation entry, the plugin will just display the English default text instead.
+You don't need to translate every possible line if you don't want to so please don't stress about there being so many lines - even one line translated is progress and greatly appreciated! For any uncommented/undefined translation entry, the plugin will just display the English default text instead.
 
 The best ways to contribute a translation update are:
 
