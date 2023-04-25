@@ -36,12 +36,15 @@ You'll find me (Locrian Mode#2318) in there as well, but please note that I may 
 ## Troubleshooting
 
 - First check that there are no complaints on the Status tab or any other clear signs (:FFcross::dc:) of trouble - this will already check for some common cases of misconfiguration and potential issues:
+
 ![](https://cdn.discordapp.com/attachments/1095612659711356958/1096355475391524864/image.png)
 
 - You can try to check `/xllog` if any obvious orange warnings or red errors stand out. You can filter the log to just include Lemegeton's events through the magnifier button:
+
 ![](https://cdn.discordapp.com/attachments/1095612659711356958/1098856456633204856/image.png)
 
 - Hop over to the Discord server and ask! When you are asking about a problem, you may be asked to generate a snapshot of your Lemegeton configuration and copy paste it together with your question. The snapshot does not include any identifiable information, and it may look like a bunch of random characters, but that's perfectly normal. You can generate the snapshot like this:
+
 ![](https://cdn.discordapp.com/attachments/1095612659711356958/1096339673674158150/image.png)
 
 - You may also be asked to provide your `dalamud.log`. If this is the case, the file can be found in `%appdata%\XIVLauncher`. This does not include any identifiable information, but it does include information about all plugins you have installed and in use.
