@@ -29,7 +29,7 @@ Lemegeton is open for all kind of contributions!
 
 ## Discord server
 
-Lemegeton has a publicly available [https://discordapp.com/ Discord] server for announcements, suggestions, and questions related to the plugin. Feel free to join at: https://discord.gg/6f9MY55
+Lemegeton has a publicly available Discord server for announcements, suggestions, and questions related to the plugin. Feel free to join at: https://discord.gg/6f9MY55
 
 You'll find me (Locrian Mode#2318) in there as well, but please note that I may not be able to answer questions most of the time. It's best if you ask your questions in the #questions channel!
 
