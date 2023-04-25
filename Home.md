@@ -25,7 +25,9 @@ You don't need to worry about manually updating - you will get update notificati
 
 Lemegeton is open for all kind of contributions!
 
--todo-
+- Contributing new modules and features: https://github.com/paissaheavyindustries/Lemegeton/wiki/How-to-contribute-modules
+- Contributing translations: https://github.com/paissaheavyindustries/Lemegeton/wiki/How-to-contribute-translations
+- Contributing opcodes: https://github.com/paissaheavyindustries/Lemegeton/wiki/How-to-contribute-opcodes
 
 ## Discord server
 
